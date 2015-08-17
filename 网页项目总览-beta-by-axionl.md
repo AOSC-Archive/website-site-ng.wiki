@@ -46,20 +46,20 @@
       - 未来开发方向
 
   ### 首页
-  - 社区的内容（社区活动图片和社区项目等，*简约展示*）
-    - 活动图片展示
-      支持单击，然后在二级页面中查看大图（支持左右滚动、关闭图片、显示详细介绍等控件）（TODO：将来可能在此处和banner处支持视频）
-    - 社区项目展示
-      仅支持纯文本介绍（字数不宜太多），并且有面板折叠功能，便于简化页面熵。点击项目名称转跳至projects介绍页面（新建标签页）的对应项目位置。
-      左侧小圆点以不同颜色表示当前激活的面板和未激活的面板（#5E7395/#BDCCD4）
-  - 新闻发布的最新3条或更多，至少要有标题（支持图片内容）（目前确认为）
-  - 链接到发行版下载
-  - 链接到about页面
-    -包含小预览图片中more按键和download下方的about按键
-    *more按键直接连接到图片展示页*
-  - 选登一个哲学观点
-    Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. -- Linus Torvalds）
-    具体效果：首页banner向下滑动，逐步收缩，当收缩到1/2高度时（自适应），展示哲学观点，同时将banner的背景图透明度调至70%
+    - 社区的内容（社区活动图片和社区项目等，*简约展示*）
+      - 活动图片展示
+        支持单击，然后在二级页面中查看大图（支持左右滚动、关闭图片、显示详细介绍等控件）（TODO：将来可能在此处和banner处支持视频）
+      - 社区项目展示
+        仅支持纯文本介绍（字数不宜太多），并且有面板折叠功能，便于简化页面熵。点击项目名称转跳至projects介绍页面（新建标签页）的对应项目位置。
+        左侧小圆点以不同颜色表示当前激活的面板和未激活的面板（#5E7395/#BDCCD4）
+    - 新闻发布的最新3条或更多，至少要有标题（支持图片内容）（目前确认为）
+    - 链接到发行版下载
+    - 链接到about页面
+      -包含小预览图片中more按键和download下方的about按键
+      *more按键直接连接到图片展示页*
+    - 选登一个哲学观点
+      Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. -- Linus Torvalds）
+      具体效果：首页banner向下滑动，逐步收缩，当收缩到1/2高度时（自适应），展示哲学观点，同时将banner的背景图透明度调至70%
 
   ### 社区介绍 (**指派->Junde: 审阅调整此节**)
   - 社区的结构（团队）介绍
