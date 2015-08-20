@@ -1,4 +1,4 @@
-# 产品需求 
+# 产品需求
 ## 最主要用途
     - 增加普通用户的数量
     - 提供便捷的发行版下载
@@ -57,7 +57,7 @@
      - banner
         【矩形】 颜色#F2F2F2 高度230px/具体情况自适应
         *有特殊变形的在后期会特殊注明*
-        shadow y:3px 模糊：3px 阴影颜色 #000000 透明度 35%
+        【shadow】 y:3px 模糊：3px 颜色 #000000 透明度 35%
      - body
         【收腰结构】 颜色#F2F2F2 基本宽度 1068px 最小宽度690px
         【背景色】 #5E7395
@@ -66,7 +66,7 @@
         *采用复合进度条及footer与刷新进度条融为一体*
         【矩形】 底色 #E6E6E6 刷新色 #BDCCD4 统一高度30px
         【文字】 颜色 #5E7395 刷新色 #F2F2F2 常规文字 汉仪旗黑 40s 12pt
-    1. 首页
+    1. 首页 AOSC
       - banner标题文字
         【DO】字形 汉仪旗黑 80W 90pt 颜色 #5E7395
         【something new】字形 汉仪旗黑 50s 24pt 颜色 #5E7395
@@ -93,7 +93,7 @@
       - 预览图部分以及about按键
         【包含小预览图片中more按键和download下方的about按键（需要时给出SVG/FontAwesome）】
         *more按键直接链接到about页面中的图片展示页*
-        - 【more按钮】 大小 13*13px 配色 #5E7395（SVG）
+        - 【more按钮】 大小 13*13px 配色 #5E7395（SVG/FontAwesome）
         - 【about按钮】两下圆角为 6px 长*宽 162*50px 【按钮颜色】#F2F2F2 【字形】汉仪旗黑 45s 24pt【文字颜色】 #5E7395
         - 【预览图大小】60*60px
           *此处用于展示活动图片。支持单击，然后在二级页面中查看大图（支持左右滚动、关闭图片、显示详细介绍等控件）*
@@ -102,7 +102,12 @@
         Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. -- Linus Torvalds）
         具体效果：首页banner向下滑动，逐步收缩，当收缩到1/2高度时（自适应），展示哲学观点，同时将banner的背景图透明度调至#F2F2F2 70%
         随后向下滚动138px后淡出（自适应时看着办）
-    2. 新闻展示
+    2. 新闻展示 NEWS
+      *显示标题，日期，关键词，内容
+      标识新闻属于什么类型：安全通告、系统新闻、社区活动
+      顶置显示功能
+      代码上，放置锚作为消息的唯一标识和定位，格式 #news-ddmmyyyy-the-title-in-lowercase*
+
       - banner标题文字
         【NEWS】字形 汉仪旗黑 80W 60pt 颜色 #5E7395
         【Read hard, get it all caught up! :-D】字形 汉仪旗黑 50s 24pt 颜色 #5E7395 *左对齐NEWS*
@@ -131,7 +136,7 @@
           - 【文字】字形 汉仪旗黑 45s 10pt 颜色 #5E7395
         【返回顶部】
         【Return to the top】字形 汉仪旗黑 45s 10pt 颜色 #5E7395 （ICON支持SVG/FontAwesome）
-      3. 项目展示
+      3. 项目展示 PROJECTS
       - banner标题文字
         【PROJECTS】字形 汉仪旗黑 80W 60pt 颜色 #5E7395
         【Not just another brick in the wall.】字形 汉仪旗黑 50s 24pt 颜色 #5E7395 *左对齐PROJECTS*
@@ -152,7 +157,22 @@
           - 【链接】字形 汉仪旗黑 45s 9pt 颜色 #D70A53
           - 【项目logo】宽*高74*74px *左对齐OTHER PROJECTS左侧矩形框*
 
-      4.
+      4. 服务SERVICES
+        *在nav使用小箭头(SVG/FontAwesome 颜色 #5E7395)表示展开弹出菜单*
+        【弹出菜单】
+          - 【矩形】 宽*高 120*45px 颜色 #F2F2F2
+          - 【shadow】 y:3px 模糊：3px 颜色 #000000 透明度 35%
+          - 【文字】字形 汉仪旗黑 45s 14pt 颜色 #5E7395
+          - 【超链接】https://webchat.freenode.net/?channels=aosc  https://pastebin.anthonos.org/
+          *动画部分同https://w-qc.anthonos.org/*
+      4. SOURCE
+        *在nav使用小箭头(SVG/FontAwesome 颜色 #5E7395)表示展开弹出菜单*
+        【弹出菜单】
+          - 【矩形】 宽*高 120*45px 颜色 #F2F2F2
+          - 【shadow】 y:3px 模糊：3px 颜色 #000000 透明度 35%
+          - 【文字】字形 汉仪旗黑 45s 14pt 颜色 #5E7395
+          - 【超链接】https://github.com/AOSC-Dev/  https://gitcafe.com/AOSC-Dev/
+          *动画部分同https://w-qc.anthonos.org/*
 
 
 
@@ -187,7 +207,7 @@
 
 
 
-###########################################################################################。･ﾟ･(つд`ﾟ)･ﾟ･版式去死
+################################。･ﾟ･(つд`ﾟ)･ﾟ･版式去死############################################
 
     2. 社区介绍 (**指派->Junde: 审阅调整此节**)
       - 社区的结构（团队）介绍
