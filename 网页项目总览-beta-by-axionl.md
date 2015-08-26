@@ -52,8 +52,8 @@
         - nav
           【矩形】
             - 颜色#E6E6E6 高度45px/具体情况自适应
-            - AOSC矩形衬底 宽度*高度 auto*45px 颜色#5E7395
-            - DOWNLOAD 矩形衬底 宽度*高度 auto*45px 颜色 #D70A53
+            - AOSC矩形衬底 宽度x高度 auto x 45px 颜色#5E7395
+            - DOWNLOAD 矩形衬底 宽度x高度 auto x 45px 颜色 #D70A53
           【文字】（目前采用）
             字形：常规文字 汉仪旗黑 40s 16pt / “aosc”和“download” 汉仪旗黑 40s 18pt
             文字对齐：“aosc”和“download”分别对齐左右收腰部分/常规文字靠近“AOSC”等距对齐。所有文字均与nav居中对齐
